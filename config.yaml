@@ -1,0 +1,27 @@
+project:
+  name: "QVFS-SGTN"
+  seed: 42
+
+data_pipeline:
+  window_size_minutes: 5
+  sampling_rate: 100  # Hz
+  normalization: "z-score"
+  noise_injection:
+    type: "gaussian"
+    level: 0.05
+
+quantum_layer:
+  n_qubits: 4
+  n_layers: 2
+  backend: "default.qubit"
+
+model:
+  hidden_channels: 64
+  num_heads: 4
+  time_steps: 16
+  tau: 2.0  # LIF membrane time constant
+
+training:
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.001

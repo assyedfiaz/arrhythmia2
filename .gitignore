@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
+.venv
+venv/
+ENV/
+env/
+
+# Data
+data/
+spark-warehouse/
+hadoop/
+
+# Logs
+*.log
+
+# Plots & Reports (Optional - keep figures but maybe not all)
+# Keeping figures for now as they are results

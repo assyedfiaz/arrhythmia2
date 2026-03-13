@@ -1,0 +1,24 @@
+# Core
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+pyyaml>=6.0
+pyarrow>=11.0.0
+kaggle>=1.5.12
+
+# Phase 1: Data Engineering
+pyspark>=3.2.0
+
+# Phase 2: Quantum
+pennylane>=0.28.0
+qiskit>=0.40.0
+
+# Phase 3: Modeling & Neuromorphic
+torch>=1.12.0
+torch-geometric>=2.1.0
+spikingjelly>=0.0.0.0.12
+
+# Phase 4: Evaluation & Plotting
+matplotlib>=3.5.0
+seaborn>=0.11.0
+scikit-learn>=1.0.0
